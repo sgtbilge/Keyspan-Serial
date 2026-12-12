@@ -1,0 +1,22 @@
+# macOS & Finder
+.DS_Store
+*.swp
+*~
+
+# Xcode user-specific & build artifacts
+**/xcuserdata/
+DerivedData/
+build/
+*.xcresult
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Original vendor archives
+*.sit
+*.hqx
+*.sit.hqx

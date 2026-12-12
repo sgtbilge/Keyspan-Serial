@@ -1,0 +1,177 @@
+name: KeyspanUSA28
+options:
+  bundleIdPrefix: com.triangulum-research
+  deploymentTarget:
+    macOS: "27.2"
+  xcodeVersion: "27.2"
+  createIntermediateGroups: true
+
+fileGroups:
+  - README.md
+  - Scripts
+
+settings:
+  base:
+    MARKETING_VERSION: "1.3.7"
+    CURRENT_PROJECT_VERSION: "2"
+    CODE_SIGN_IDENTITY: "-"
+    DEVELOPMENT_TEAM: ""
+    ENABLE_HARDENED_RUNTIME: NO
+
+targets:
+  KeyspanUSA28Driver:
+    type: driver-extension
+    platform: macOS
+    sources:
+      - path: Sources/Driver
+        excludes:
+          - "**/*.plist"
+          - "**/*.entitlements"
+      - path: Sources/Driver/Info.plist
+        buildPhase: none
+      - path: Sources/Driver/KeyspanUSA28Driver.entitlements
+        buildPhase: none
+      - path: Sources/Shared/KeyspanProtocol.h
+      - path: Sources/Shared/KeyspanProtocol.c
+      - path: Sources/Shared/KeyspanFirmware.h
+      - path: Sources/Shared/KeyspanFirmware.c
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.triangulum-research.KeyspanUSA28.Driver
+        PRODUCT_NAME: com.triangulum-research.KeyspanUSA28.Driver
+        INFOPLIST_FILE: Sources/Driver/Info.plist
+        SDKROOT: driverkit
+        DRIVERKIT_DEPLOYMENT_TARGET: "27.2"
+        CLANG_CXX_LANGUAGE_STANDARD: c++20
+        CLANG_C_LANGUAGE_STANDARD: c11
+        GENERATE_INFOPLIST_FILE: NO
+        SKIP_INSTALL: YES
+      configs:
+        Debug:
+          CODE_SIGN_IDENTITY: "-"
+          CODE_SIGN_ENTITLEMENTS: ""
+          CODE_SIGNING_ALLOWED: NO
+          CODE_SIGNING_REQUIRED: NO
+        Release:
+          CODE_SIGN_STYLE: Automatic
+          CODE_SIGN_IDENTITY: "Apple Development"
+          CODE_SIGN_ENTITLEMENTS: Sources/Driver/KeyspanUSA28Driver.entitlements
+    dependencies:
+      - sdk: DriverKit.framework
+      - sdk: USBDriverKit.framework
+      - sdk: SerialDriverKit.framework
+
+  KeyspanUSA28:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/App
+        excludes:
+          - "**/*.plist"
+          - "**/*.entitlements"
+      - path: Sources/App/Info.plist
+        buildPhase: none
+      - path: Sources/App/KeyspanUSA28.entitlements
+        buildPhase: none
+      - path: Sources/KeyspanBridge
+      - path: Sources/Shared/KeyspanProtocol.h
+      - path: Sources/Shared/KeyspanProtocol.c
+      - path: Sources/Shared/KeyspanFirmware.h
+      - path: Sources/Shared/KeyspanFirmware.c
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.triangulum-research.KeyspanUSA28
+        PRODUCT_NAME: KeyspanUSA28
+        INFOPLIST_FILE: Sources/App/Info.plist
+        SWIFT_VERSION: "6.0"
+        SWIFT_OBJC_BRIDGING_HEADER: Sources/Shared/KeyspanBridgingHeader.h
+        MACOSX_DEPLOYMENT_TARGET: "27.2"
+        GENERATE_INFOPLIST_FILE: NO
+      configs:
+        Debug:
+          CODE_SIGN_IDENTITY: "-"
+          CODE_SIGN_ENTITLEMENTS: ""
+          CODE_SIGNING_ALLOWED: NO
+          CODE_SIGNING_REQUIRED: NO
+        Release:
+          CODE_SIGN_STYLE: Automatic
+          CODE_SIGN_IDENTITY: "Apple Development"
+          CODE_SIGN_ENTITLEMENTS: Sources/App/KeyspanUSA28.entitlements
+    dependencies:
+      - target: KeyspanUSA28Driver
+        embed: true
+        codeSign: true
+      - sdk: IOKit.framework
+      - sdk: IOUSBHost.framework
+      - sdk: SystemExtensions.framework
+
+  keyspan-usa28-bridge:
+    type: tool
+    platform: macOS
+    sources:
+      - path: Sources/CLI
+      - path: Sources/KeyspanBridge
+      - path: Sources/Shared/KeyspanProtocol.h
+      - path: Sources/Shared/KeyspanProtocol.c
+      - path: Sources/Shared/KeyspanFirmware.h
+      - path: Sources/Shared/KeyspanFirmware.c
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.triangulum-research.KeyspanUSA28.CLI
+        PRODUCT_NAME: keyspan-usa28-bridge
+        SWIFT_VERSION: "6.0"
+        SWIFT_OBJC_BRIDGING_HEADER: Sources/Shared/KeyspanBridgingHeader.h
+        MACOSX_DEPLOYMENT_TARGET: "27.2"
+    dependencies:
+      - sdk: IOKit.framework
+      - sdk: IOUSBHost.framework
+
+  KeyspanProtocolTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests/KeyspanProtocolXCTests.swift
+      - path: Sources/Shared/KeyspanProtocol.h
+      - path: Sources/Shared/KeyspanProtocol.c
+      - path: Sources/Shared/KeyspanFirmware.h
+      - path: Sources/Shared/KeyspanFirmware.c
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.triangulum-research.KeyspanUSA28.Tests
+        PRODUCT_NAME: KeyspanProtocolTests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "6.0"
+        SWIFT_OBJC_BRIDGING_HEADER: Sources/Shared/KeyspanBridgingHeader.h
+        MACOSX_DEPLOYMENT_TARGET: "27.2"
+
+schemes:
+  KeyspanUSA28:
+    build:
+      targets:
+        KeyspanUSA28: all
+        KeyspanProtocolTests: [test]
+    run:
+      config: Debug
+      executable: KeyspanUSA28
+    test:
+      config: Debug
+      targets:
+        - KeyspanProtocolTests
+
+  keyspan-usa28-bridge:
+    build:
+      targets:
+        keyspan-usa28-bridge: all
+        KeyspanProtocolTests: [test]
+    run:
+      config: Debug
+      executable: keyspan-usa28-bridge
+    test:
+      config: Debug
+      targets:
+        - KeyspanProtocolTests
+
+  KeyspanUSA28Driver:
+    build:
+      targets:
+        KeyspanUSA28Driver: all

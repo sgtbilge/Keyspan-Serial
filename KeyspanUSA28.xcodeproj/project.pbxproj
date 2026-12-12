@@ -1,0 +1,800 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		051A28E4216E178E6E5B87FD /* KeyspanUSA28Controller.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 5C678C3F7A581E8E0D24E3FD /* KeyspanUSA28Controller.cpp */; };
+		103DEF222CDB510640CF5438 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E15D576879FBA8DAB889992B /* IOKit.framework */; };
+		14C48D569405169B66D7662A /* KeyspanUSA28SerialPort.iig in Sources */ = {isa = PBXBuildFile; fileRef = 7FE8B0039BD968E0F80922BD /* KeyspanUSA28SerialPort.iig */; };
+		18F28DB141C0C1FA8D7FD79C /* DriverKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4E6D2B55BCE0C81892A02293 /* DriverKit.framework */; };
+		444F14B323AD64DE524FDCFE /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C451787FCF2D33334792D320 /* ContentView.swift */; };
+		56A51713E24BB42714F9606E /* KeyspanUSA28Controller.iig in Sources */ = {isa = PBXBuildFile; fileRef = 9BAA647F5B3F9B29AC15A749 /* KeyspanUSA28Controller.iig */; };
+		5E14600F0813FA95A2CB2E65 /* KeyspanViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 005E6AEAE4C0237CD8E452D9 /* KeyspanViewModel.swift */; };
+		5FDC0A1FF565CF296E118FEA /* KeyspanUSA28Driver.dext in Embed System Extensions */ = {isa = PBXBuildFile; fileRef = 5FD61F1B3863E2512FB28F04 /* KeyspanUSA28Driver.dext */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		61D27CDFADBE136198D2CCEC /* KeyspanUSA28FirmwareLoader.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A953054B6DF017BB0BB13A3B /* KeyspanUSA28FirmwareLoader.cpp */; };
+		6341800F094B5AFAFB039A32 /* KeyspanUSA28SerialPort.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 8CF58849B22DC0874C2B1DB1 /* KeyspanUSA28SerialPort.cpp */; };
+		6877C08FD885D717B791397D /* DriverStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E6C370F9C9C11EA042A94FC /* DriverStatusView.swift */; };
+		75459F8AAFFDEE31A5BFB080 /* KeyspanProtocol.c in Sources */ = {isa = PBXBuildFile; fileRef = 5A6155309942B31C32FDB7CD /* KeyspanProtocol.c */; };
+		7A1D3BEFD715DB27731536FB /* KeyspanFirmware.c in Sources */ = {isa = PBXBuildFile; fileRef = 9D60CAF22A63FE40CC230C5E /* KeyspanFirmware.c */; };
+		7F56126623D6C40024770FAD /* KeyspanProtocol.c in Sources */ = {isa = PBXBuildFile; fileRef = 5A6155309942B31C32FDB7CD /* KeyspanProtocol.c */; };
+		83C24EFF47E4B4F02124462E /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 633EFE5154C68B43E74846AC /* main.swift */; };
+		8A7C5E525095335D71313CFF /* PortCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27AC294927F46FB316805555 /* PortCardView.swift */; };
+		8C3F74FCC67DEAA61AC8119D /* USBDriverKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 430554F6383EC16D786FCD96 /* USBDriverKit.framework */; };
+		9171914D49E4E0FAFE89000E /* KeyspanProtocolXCTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCAFE66DA735C78AEA619229 /* KeyspanProtocolXCTests.swift */; };
+		9345F809BEB83815FC0B70D5 /* SerialDriverKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3B6FB04D20279685F5ECF9CC /* SerialDriverKit.framework */; };
+		99181E25DDC2DE038EFE7B35 /* KeyspanFirmware.c in Sources */ = {isa = PBXBuildFile; fileRef = 9D60CAF22A63FE40CC230C5E /* KeyspanFirmware.c */; };
+		9BECED2EF6A77F56C2FD5247 /* KeyspanUSBController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1927316085954A21DAB233A0 /* KeyspanUSBController.swift */; };
+		A297CA0FE2EA35A5A273807A /* KeyspanFirmware.c in Sources */ = {isa = PBXBuildFile; fileRef = 9D60CAF22A63FE40CC230C5E /* KeyspanFirmware.c */; };
+		A67131CDE6862F009F2C5832 /* KeyspanProtocol.c in Sources */ = {isa = PBXBuildFile; fileRef = 5A6155309942B31C32FDB7CD /* KeyspanProtocol.c */; };
+		AD4C125CF02965865802B532 /* KeyspanUSBController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1927316085954A21DAB233A0 /* KeyspanUSBController.swift */; };
+		BEBE46686DFF93129896EB22 /* KeyspanPortState.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAF85DDAE97304E404EA76DC /* KeyspanPortState.swift */; };
+		C4BE6644FCC2B4B6456AE81B /* KeyspanApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 266D9C47E77B41A9AFD94E15 /* KeyspanApp.swift */; };
+		D3F4F76700E906AF05564266 /* DriverExtensionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C73ACD0617B5F3AB00CBACE /* DriverExtensionManager.swift */; };
+		D82A950DF1DC4EB284FEE833 /* IOUSBHost.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D3AE92A6EE6F302834CC1530 /* IOUSBHost.framework */; };
+		E64B59D0184BCECFA6962786 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E15D576879FBA8DAB889992B /* IOKit.framework */; };
+		EAE070F14C3A1733D908538E /* KeyspanPortState.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAF85DDAE97304E404EA76DC /* KeyspanPortState.swift */; };
+		F3FCC02A05AC90487BF20C76 /* SystemExtensions.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2852EAFB4F9A9A2153698306 /* SystemExtensions.framework */; };
+		F6108E95E11130037B6739DA /* KeyspanUSA28FirmwareLoader.iig in Sources */ = {isa = PBXBuildFile; fileRef = 875EE7191E1924BA55C23ABB /* KeyspanUSA28FirmwareLoader.iig */; };
+		FD51BC21B7E63056EAD39372 /* KeyspanProtocol.c in Sources */ = {isa = PBXBuildFile; fileRef = 5A6155309942B31C32FDB7CD /* KeyspanProtocol.c */; };
+		FF55E81486CB93F80B2B3B73 /* IOUSBHost.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D3AE92A6EE6F302834CC1530 /* IOUSBHost.framework */; };
+		FF7D82833E1C755CD0248CD2 /* KeyspanFirmware.c in Sources */ = {isa = PBXBuildFile; fileRef = 9D60CAF22A63FE40CC230C5E /* KeyspanFirmware.c */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7ABAE7369358D0BA9EDA18BB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9FCE34A7BB9F453A2BB3FF66 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A69BC6259F76E73818E61978;
+			remoteInfo = KeyspanUSA28Driver;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4168A4FF4D747021693D1D15 /* Embed System Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(SYSTEM_EXTENSIONS_FOLDER_PATH)";
+			dstSubfolderSpec = 16;
+			files = (
+				5FDC0A1FF565CF296E118FEA /* KeyspanUSA28Driver.dext in Embed System Extensions */,
+			);
+			name = "Embed System Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		005E6AEAE4C0237CD8E452D9 /* KeyspanViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyspanViewModel.swift; sourceTree = "<group>"; };
+		1307D6111C3D5A292F102724 /* KeyspanProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = KeyspanProtocol.h; sourceTree = "<group>"; };
+		1927316085954A21DAB233A0 /* KeyspanUSBController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyspanUSBController.swift; sourceTree = "<group>"; };
+		1C73ACD0617B5F3AB00CBACE /* DriverExtensionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverExtensionManager.swift; sourceTree = "<group>"; };
+		1F97F6A7D69BF5ADA24A5C5F /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		266D9C47E77B41A9AFD94E15 /* KeyspanApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyspanApp.swift; sourceTree = "<group>"; };
+		27AC294927F46FB316805555 /* PortCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortCardView.swift; sourceTree = "<group>"; };
+		2852EAFB4F9A9A2153698306 /* SystemExtensions.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemExtensions.framework; path = System/Library/Frameworks/SystemExtensions.framework; sourceTree = SDKROOT; };
+		2E6C370F9C9C11EA042A94FC /* DriverStatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverStatusView.swift; sourceTree = "<group>"; };
+		3B6FB04D20279685F5ECF9CC /* SerialDriverKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SerialDriverKit.framework; path = System/Library/Frameworks/SerialDriverKit.framework; sourceTree = SDKROOT; };
+		430554F6383EC16D786FCD96 /* USBDriverKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = USBDriverKit.framework; path = System/Library/Frameworks/USBDriverKit.framework; sourceTree = SDKROOT; };
+		4E6D2B55BCE0C81892A02293 /* DriverKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DriverKit.framework; path = System/Library/Frameworks/DriverKit.framework; sourceTree = SDKROOT; };
+		4F7B9101ED29ADB49278CBB0 /* KeyspanProtocolTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KeyspanProtocolTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5A6155309942B31C32FDB7CD /* KeyspanProtocol.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = KeyspanProtocol.c; sourceTree = "<group>"; };
+		5C678C3F7A581E8E0D24E3FD /* KeyspanUSA28Controller.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = KeyspanUSA28Controller.cpp; sourceTree = "<group>"; };
+		5FD61F1B3863E2512FB28F04 /* KeyspanUSA28Driver.dext */ = {isa = PBXFileReference; explicitFileType = "wrapper.driver-extension"; includeInIndex = 0; path = KeyspanUSA28Driver.dext; sourceTree = BUILT_PRODUCTS_DIR; };
+		633EFE5154C68B43E74846AC /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		6C93A7376B0FD6690CBCD589 /* KeyspanUSA28Driver.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = KeyspanUSA28Driver.entitlements; sourceTree = "<group>"; };
+		7E46376477A6D4BFD668EBE8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		7FE8B0039BD968E0F80922BD /* KeyspanUSA28SerialPort.iig */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.iig; path = KeyspanUSA28SerialPort.iig; sourceTree = "<group>"; };
+		875EE7191E1924BA55C23ABB /* KeyspanUSA28FirmwareLoader.iig */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.iig; path = KeyspanUSA28FirmwareLoader.iig; sourceTree = "<group>"; };
+		892D9A9B83B2AD48CFD7BD0A /* KeyspanUSA28.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KeyspanUSA28.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8CF58849B22DC0874C2B1DB1 /* KeyspanUSA28SerialPort.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = KeyspanUSA28SerialPort.cpp; sourceTree = "<group>"; };
+		9BAA647F5B3F9B29AC15A749 /* KeyspanUSA28Controller.iig */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.iig; path = KeyspanUSA28Controller.iig; sourceTree = "<group>"; };
+		9D60CAF22A63FE40CC230C5E /* KeyspanFirmware.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = KeyspanFirmware.c; sourceTree = "<group>"; };
+		A59D7E424E1E54CECBF38D5A /* keyspan-usa28-bridge */ = {isa = PBXFileReference; includeInIndex = 0; path = "keyspan-usa28-bridge"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A953054B6DF017BB0BB13A3B /* KeyspanUSA28FirmwareLoader.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = KeyspanUSA28FirmwareLoader.cpp; sourceTree = "<group>"; };
+		AE13892CFF3E80756A26C055 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		BCAFE66DA735C78AEA619229 /* KeyspanProtocolXCTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyspanProtocolXCTests.swift; sourceTree = "<group>"; };
+		BCB1F576DE62C50AB58FD9CA /* generate_firmware_headers.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = generate_firmware_headers.py; sourceTree = "<group>"; };
+		C451787FCF2D33334792D320 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D3AE92A6EE6F302834CC1530 /* IOUSBHost.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOUSBHost.framework; path = System/Library/Frameworks/IOUSBHost.framework; sourceTree = SDKROOT; };
+		E15D576879FBA8DAB889992B /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		EAF85DDAE97304E404EA76DC /* KeyspanPortState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyspanPortState.swift; sourceTree = "<group>"; };
+		F80BF52F4BCA17A2244AF18B /* KeyspanUSA28.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = KeyspanUSA28.entitlements; sourceTree = "<group>"; };
+		FD729A567CCD7A72D79146A5 /* KeyspanFirmware.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = KeyspanFirmware.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0DA95D88651D6019241531B1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E64B59D0184BCECFA6962786 /* IOKit.framework in Frameworks */,
+				D82A950DF1DC4EB284FEE833 /* IOUSBHost.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2C9DAFC5B1BFCA21353F78AC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				103DEF222CDB510640CF5438 /* IOKit.framework in Frameworks */,
+				FF55E81486CB93F80B2B3B73 /* IOUSBHost.framework in Frameworks */,
+				F3FCC02A05AC90487BF20C76 /* SystemExtensions.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6BB98ED26927A2CC39C3B923 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				18F28DB141C0C1FA8D7FD79C /* DriverKit.framework in Frameworks */,
+				8C3F74FCC67DEAA61AC8119D /* USBDriverKit.framework in Frameworks */,
+				9345F809BEB83815FC0B70D5 /* SerialDriverKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		278A4CBDD34B2613848AC535 = {
+			isa = PBXGroup;
+			children = (
+				1F97F6A7D69BF5ADA24A5C5F /* README.md */,
+				CA0BC18020412AF07224FEA4 /* Scripts */,
+				E7A8AE0CEE99BDE23E4B2D15 /* Sources */,
+				63A5423574A2BDF818812EE7 /* Tests */,
+				499600D3A25CF3F8905858E5 /* Frameworks */,
+				3CEC0A1842F7826A90865720 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2DE6165B7B2625B85208DFC0 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C451787FCF2D33334792D320 /* ContentView.swift */,
+				1C73ACD0617B5F3AB00CBACE /* DriverExtensionManager.swift */,
+				2E6C370F9C9C11EA042A94FC /* DriverStatusView.swift */,
+				AE13892CFF3E80756A26C055 /* Info.plist */,
+				266D9C47E77B41A9AFD94E15 /* KeyspanApp.swift */,
+				F80BF52F4BCA17A2244AF18B /* KeyspanUSA28.entitlements */,
+				005E6AEAE4C0237CD8E452D9 /* KeyspanViewModel.swift */,
+				27AC294927F46FB316805555 /* PortCardView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3CEC0A1842F7826A90865720 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A59D7E424E1E54CECBF38D5A /* keyspan-usa28-bridge */,
+				4F7B9101ED29ADB49278CBB0 /* KeyspanProtocolTests.xctest */,
+				892D9A9B83B2AD48CFD7BD0A /* KeyspanUSA28.app */,
+				5FD61F1B3863E2512FB28F04 /* KeyspanUSA28Driver.dext */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		41E9E2FDA8E18EEE9403544B /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				9D60CAF22A63FE40CC230C5E /* KeyspanFirmware.c */,
+				FD729A567CCD7A72D79146A5 /* KeyspanFirmware.h */,
+				5A6155309942B31C32FDB7CD /* KeyspanProtocol.c */,
+				1307D6111C3D5A292F102724 /* KeyspanProtocol.h */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		499600D3A25CF3F8905858E5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4E6D2B55BCE0C81892A02293 /* DriverKit.framework */,
+				E15D576879FBA8DAB889992B /* IOKit.framework */,
+				D3AE92A6EE6F302834CC1530 /* IOUSBHost.framework */,
+				3B6FB04D20279685F5ECF9CC /* SerialDriverKit.framework */,
+				2852EAFB4F9A9A2153698306 /* SystemExtensions.framework */,
+				430554F6383EC16D786FCD96 /* USBDriverKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		63A5423574A2BDF818812EE7 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				BCAFE66DA735C78AEA619229 /* KeyspanProtocolXCTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		A0A34F86268A23E984DFB970 /* Driver */ = {
+			isa = PBXGroup;
+			children = (
+				7E46376477A6D4BFD668EBE8 /* Info.plist */,
+				5C678C3F7A581E8E0D24E3FD /* KeyspanUSA28Controller.cpp */,
+				9BAA647F5B3F9B29AC15A749 /* KeyspanUSA28Controller.iig */,
+				6C93A7376B0FD6690CBCD589 /* KeyspanUSA28Driver.entitlements */,
+				A953054B6DF017BB0BB13A3B /* KeyspanUSA28FirmwareLoader.cpp */,
+				875EE7191E1924BA55C23ABB /* KeyspanUSA28FirmwareLoader.iig */,
+				8CF58849B22DC0874C2B1DB1 /* KeyspanUSA28SerialPort.cpp */,
+				7FE8B0039BD968E0F80922BD /* KeyspanUSA28SerialPort.iig */,
+			);
+			path = Driver;
+			sourceTree = "<group>";
+		};
+		CA0BC18020412AF07224FEA4 /* Scripts */ = {
+			isa = PBXGroup;
+			children = (
+				BCB1F576DE62C50AB58FD9CA /* generate_firmware_headers.py */,
+			);
+			path = Scripts;
+			sourceTree = "<group>";
+		};
+		CDDCDE5EC1E2377630517F7D /* KeyspanBridge */ = {
+			isa = PBXGroup;
+			children = (
+				EAF85DDAE97304E404EA76DC /* KeyspanPortState.swift */,
+				1927316085954A21DAB233A0 /* KeyspanUSBController.swift */,
+			);
+			path = KeyspanBridge;
+			sourceTree = "<group>";
+		};
+		D705839EBB0B54A292BF935F /* CLI */ = {
+			isa = PBXGroup;
+			children = (
+				633EFE5154C68B43E74846AC /* main.swift */,
+			);
+			path = CLI;
+			sourceTree = "<group>";
+		};
+		E7A8AE0CEE99BDE23E4B2D15 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				2DE6165B7B2625B85208DFC0 /* App */,
+				D705839EBB0B54A292BF935F /* CLI */,
+				A0A34F86268A23E984DFB970 /* Driver */,
+				CDDCDE5EC1E2377630517F7D /* KeyspanBridge */,
+				41E9E2FDA8E18EEE9403544B /* Shared */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		41232CFE2BF9592A59ED594A /* KeyspanUSA28 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 30B26AE2358191B5DDC84D65 /* Build configuration list for PBXNativeTarget "KeyspanUSA28" */;
+			buildPhases = (
+				FCABC5DE12469A7B2ED5CB2F /* Sources */,
+				2C9DAFC5B1BFCA21353F78AC /* Frameworks */,
+				4168A4FF4D747021693D1D15 /* Embed System Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B2F6CA923A83D04C79BE9D09 /* PBXTargetDependency */,
+			);
+			name = KeyspanUSA28;
+			packageProductDependencies = (
+			);
+			productName = KeyspanUSA28;
+			productReference = 892D9A9B83B2AD48CFD7BD0A /* KeyspanUSA28.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A6074A677413CF9603A689F9 /* KeyspanProtocolTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CD450609C2DD3D8D6950C192 /* Build configuration list for PBXNativeTarget "KeyspanProtocolTests" */;
+			buildPhases = (
+				D23E2AEB1AF9BFB7B40842B2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KeyspanProtocolTests;
+			packageProductDependencies = (
+			);
+			productName = KeyspanProtocolTests;
+			productReference = 4F7B9101ED29ADB49278CBB0 /* KeyspanProtocolTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A69BC6259F76E73818E61978 /* KeyspanUSA28Driver */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EC43F1174DC7BD28ECD632AC /* Build configuration list for PBXNativeTarget "KeyspanUSA28Driver" */;
+			buildPhases = (
+				482F739ECC5202D26903BCE5 /* Sources */,
+				6BB98ED26927A2CC39C3B923 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KeyspanUSA28Driver;
+			packageProductDependencies = (
+			);
+			productName = KeyspanUSA28Driver;
+			productReference = 5FD61F1B3863E2512FB28F04 /* KeyspanUSA28Driver.dext */;
+			productType = "com.apple.product-type.driver-extension";
+		};
+		B5853BCD6CECEB544A7B30E8 /* keyspan-usa28-bridge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8DB52DF89719DA6162D2B576 /* Build configuration list for PBXNativeTarget "keyspan-usa28-bridge" */;
+			buildPhases = (
+				347CAB83436394B4C74F399E /* Sources */,
+				0DA95D88651D6019241531B1 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "keyspan-usa28-bridge";
+			packageProductDependencies = (
+			);
+			productName = "keyspan-usa28-bridge";
+			productReference = A59D7E424E1E54CECBF38D5A /* keyspan-usa28-bridge */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9FCE34A7BB9F453A2BB3FF66 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					41232CFE2BF9592A59ED594A = {
+						DevelopmentTeam = "";
+					};
+					A6074A677413CF9603A689F9 = {
+						DevelopmentTeam = "";
+					};
+					A69BC6259F76E73818E61978 = {
+						DevelopmentTeam = "";
+					};
+					B5853BCD6CECEB544A7B30E8 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 7C9D4AF58C2B88A7BE0C986B /* Build configuration list for PBXProject "KeyspanUSA28" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 278A4CBDD34B2613848AC535;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3CEC0A1842F7826A90865720 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A69BC6259F76E73818E61978 /* KeyspanUSA28Driver */,
+				41232CFE2BF9592A59ED594A /* KeyspanUSA28 */,
+				B5853BCD6CECEB544A7B30E8 /* keyspan-usa28-bridge */,
+				A6074A677413CF9603A689F9 /* KeyspanProtocolTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		347CAB83436394B4C74F399E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A297CA0FE2EA35A5A273807A /* KeyspanFirmware.c in Sources */,
+				EAE070F14C3A1733D908538E /* KeyspanPortState.swift in Sources */,
+				A67131CDE6862F009F2C5832 /* KeyspanProtocol.c in Sources */,
+				9BECED2EF6A77F56C2FD5247 /* KeyspanUSBController.swift in Sources */,
+				83C24EFF47E4B4F02124462E /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		482F739ECC5202D26903BCE5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99181E25DDC2DE038EFE7B35 /* KeyspanFirmware.c in Sources */,
+				FD51BC21B7E63056EAD39372 /* KeyspanProtocol.c in Sources */,
+				051A28E4216E178E6E5B87FD /* KeyspanUSA28Controller.cpp in Sources */,
+				56A51713E24BB42714F9606E /* KeyspanUSA28Controller.iig in Sources */,
+				61D27CDFADBE136198D2CCEC /* KeyspanUSA28FirmwareLoader.cpp in Sources */,
+				F6108E95E11130037B6739DA /* KeyspanUSA28FirmwareLoader.iig in Sources */,
+				6341800F094B5AFAFB039A32 /* KeyspanUSA28SerialPort.cpp in Sources */,
+				14C48D569405169B66D7662A /* KeyspanUSA28SerialPort.iig in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D23E2AEB1AF9BFB7B40842B2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A1D3BEFD715DB27731536FB /* KeyspanFirmware.c in Sources */,
+				75459F8AAFFDEE31A5BFB080 /* KeyspanProtocol.c in Sources */,
+				9171914D49E4E0FAFE89000E /* KeyspanProtocolXCTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FCABC5DE12469A7B2ED5CB2F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				444F14B323AD64DE524FDCFE /* ContentView.swift in Sources */,
+				D3F4F76700E906AF05564266 /* DriverExtensionManager.swift in Sources */,
+				6877C08FD885D717B791397D /* DriverStatusView.swift in Sources */,
+				C4BE6644FCC2B4B6456AE81B /* KeyspanApp.swift in Sources */,
+				FF7D82833E1C755CD0248CD2 /* KeyspanFirmware.c in Sources */,
+				BEBE46686DFF93129896EB22 /* KeyspanPortState.swift in Sources */,
+				7F56126623D6C40024770FAD /* KeyspanProtocol.c in Sources */,
+				AD4C125CF02965865802B532 /* KeyspanUSBController.swift in Sources */,
+				5E14600F0813FA95A2CB2E65 /* KeyspanViewModel.swift in Sources */,
+				8A7C5E525095335D71313CFF /* PortCardView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B2F6CA923A83D04C79BE9D09 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A69BC6259F76E73818E61978 /* KeyspanUSA28Driver */;
+			targetProxy = 7ABAE7369358D0BA9EDA18BB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2DFA46439BE6AC9D09F9A918 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.triangulum-research.KeyspanUSA28.CLI";
+				PRODUCT_NAME = "keyspan-usa28-bridge";
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = Sources/Shared/KeyspanBridgingHeader.h;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		2FFB9D2B169B8F1A0DB5077A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.2;
+				MARKETING_VERSION = 1.3.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		42406710AB2ED0B51DC6FB4F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.triangulum-research.KeyspanUSA28.Tests";
+				PRODUCT_NAME = KeyspanProtocolTests;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = Sources/Shared/KeyspanBridgingHeader.h;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		7211D783962996D801D6884A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_C_LANGUAGE_STANDARD = c11;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				DRIVERKIT_DEPLOYMENT_TARGET = 27.2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/Driver/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.triangulum-research.KeyspanUSA28.Driver";
+				PRODUCT_NAME = "com.triangulum-research.KeyspanUSA28.Driver";
+				SDKROOT = driverkit;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		788EE16DA2B95CEE21971632 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_C_LANGUAGE_STANDARD = c11;
+				CODE_SIGN_ENTITLEMENTS = Sources/Driver/KeyspanUSA28Driver.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DRIVERKIT_DEPLOYMENT_TARGET = 27.2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/Driver/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.triangulum-research.KeyspanUSA28.Driver";
+				PRODUCT_NAME = "com.triangulum-research.KeyspanUSA28.Driver";
+				SDKROOT = driverkit;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		8C71784B9337B75B197AA39D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.triangulum-research.KeyspanUSA28";
+				PRODUCT_NAME = KeyspanUSA28;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = Sources/Shared/KeyspanBridgingHeader.h;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A54D983495DA1B1A176BA877 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.triangulum-research.KeyspanUSA28.Tests";
+				PRODUCT_NAME = KeyspanProtocolTests;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = Sources/Shared/KeyspanBridgingHeader.h;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		AAFAE109F6B1AD0FEBD5D59F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.triangulum-research.KeyspanUSA28.CLI";
+				PRODUCT_NAME = "keyspan-usa28-bridge";
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = Sources/Shared/KeyspanBridgingHeader.h;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		BE23004DC80C73F7CFC8AE28 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.2;
+				MARKETING_VERSION = 1.3.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D6721A73CF4649F81981B2D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/App/KeyspanUSA28.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.triangulum-research.KeyspanUSA28";
+				PRODUCT_NAME = KeyspanUSA28;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = Sources/Shared/KeyspanBridgingHeader.h;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		30B26AE2358191B5DDC84D65 /* Build configuration list for PBXNativeTarget "KeyspanUSA28" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C71784B9337B75B197AA39D /* Debug */,
+				D6721A73CF4649F81981B2D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7C9D4AF58C2B88A7BE0C986B /* Build configuration list for PBXProject "KeyspanUSA28" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE23004DC80C73F7CFC8AE28 /* Debug */,
+				2FFB9D2B169B8F1A0DB5077A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8DB52DF89719DA6162D2B576 /* Build configuration list for PBXNativeTarget "keyspan-usa28-bridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAFAE109F6B1AD0FEBD5D59F /* Debug */,
+				2DFA46439BE6AC9D09F9A918 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CD450609C2DD3D8D6950C192 /* Build configuration list for PBXNativeTarget "KeyspanProtocolTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A54D983495DA1B1A176BA877 /* Debug */,
+				42406710AB2ED0B51DC6FB4F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EC43F1174DC7BD28ECD632AC /* Build configuration list for PBXNativeTarget "KeyspanUSA28Driver" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7211D783962996D801D6884A /* Debug */,
+				788EE16DA2B95CEE21971632 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9FCE34A7BB9F453A2BB3FF66 /* Project object */;
+}
