@@ -2,8 +2,7 @@ import Darwin
 import Foundation
 import IOKit
 import IOKit.usb
-import IOUSBHost
-
+@preconcurrency import IOUSBHost
 public struct KeyspanLogEntry: Identifiable, Sendable {
     public let id = UUID()
     public let timestamp: Date
@@ -21,6 +20,11 @@ public struct KeyspanLoopbackResult: Sendable {
     public let bytesSent: Int
     public let bytesReceived: Int
     public let detail: String
+}
+
+private final class UncheckedBox<T>: @unchecked Sendable {
+    var value: T
+    init(_ value: T) { self.value = value }
 }
 
 private final class PortRuntime: @unchecked Sendable {
@@ -216,12 +220,12 @@ public final class KeyspanUSBController: @unchecked Sendable {
 
     public func connectSyncOnce(timeoutSeconds: TimeInterval = 8.0) -> Error? {
         let sem = DispatchSemaphore(value: 0)
-        var outErr: Error?
+        let outErr = UncheckedBox<Error?>(nil)
         queue.async {
             self.isRunning = true
             let devices = Self.probeConnectedDevices()
             guard let active = devices.first(where: { $0.isActive }) else {
-                outErr = NSError(
+                outErr.value = NSError(
                     domain: "KeyspanUSB",
                     code: Int(kIOReturnNotFound),
                     userInfo: [NSLocalizedDescriptionKey: "No active Keyspan USA-28/28X device found."]
@@ -230,7 +234,7 @@ public final class KeyspanUSBController: @unchecked Sendable {
                 return
             }
             guard let svc = Self.findDeviceService(locationID: active.locationID, productID: active.productID) else {
-                outErr = NSError(
+                outErr.value = NSError(
                     domain: "KeyspanUSB",
                     code: Int(kIOReturnNoDevice),
                     userInfo: [NSLocalizedDescriptionKey: "Could not locate IOService for active Keyspan adapter."]
@@ -239,13 +243,13 @@ public final class KeyspanUSBController: @unchecked Sendable {
                 return
             }
             defer { IOObjectRelease(svc) }
-            outErr = self.attachActiveDeviceSync(service: svc, pid: active.productID, bcdDevice: active.bcdDevice, locationID: active.locationID)
+            outErr.value = self.attachActiveDeviceSync(service: svc, pid: active.productID, bcdDevice: active.bcdDevice, locationID: active.locationID)
             sem.signal()
         }
         if sem.wait(timeout: .now() + timeoutSeconds) == .timedOut {
             return NSError(domain: "KeyspanUSB", code: Int(kIOReturnTimeout), userInfo: [NSLocalizedDescriptionKey: "Connection timed out"])
         }
-        return outErr
+        return outErr.value
     }
 
     // MARK: - Port Control API
@@ -914,10 +918,11 @@ public final class KeyspanUSBController: @unchecked Sendable {
                     port.outFlip = flip ^ 1
                 }
                 let outData = NSMutableData(bytes: packet, length: pktLen)
+                let retainedOut = UncheckedBox(outData)
                 let sentByteCount = UInt64(slice.count)
                 do {
-                    try pipe.enqueueIORequest(with: outData, completionTimeout: 5.0) { [weak self, weak port, outData] status, _ in
-                        _ = outData
+                    try pipe.enqueueIORequest(with: outData, completionTimeout: 5.0) { [weak self, weak port, retainedOut] status, _ in
+                        _ = retainedOut
                         guard let self, let port else { return }
                         if status != kIOReturnSuccess {
                             self.log("Port \(port.index + 1) TX completion status=0x\(String(format: "%x", status))")
@@ -981,13 +986,16 @@ public final class KeyspanUSBController: @unchecked Sendable {
             try pipe.enqueueIORequest(with: buf, completionTimeout: 0) { [weak self, weak port] status, bytesTransferred in
                 guard let self, let port else { return }
                 self.queue.async {
-                    guard port.active else { return }
+                    guard port.active,
+                          bufferIndex < port.inBuffers.count,
+                          bufferIndex < port.inPipes.count else { return }
                     if status == kIOReturnAborted { return }
                     if status == kIOReturnSuccess, bytesTransferred > 0 {
                         var decoded = [UInt8](repeating: 0, count: Int(KEYSPAN_MAX_USB_PACKET_LEN))
                         var decodedLen: Int = 0
                         var errs = KeyspanRxErrors()
-                        let rawPtr = buf.bytes.assumingMemoryBound(to: UInt8.self)
+                        let rxBuf = port.inBuffers[bufferIndex]
+                        let rawPtr = rxBuf.bytes.assumingMemoryBound(to: UInt8.self)
                         keyspan_decode_rx_packet(port.profile.msgFormat, port.config.parity, rawPtr, bytesTransferred, &decoded, decoded.count, &decodedLen, &errs)
 
                         if errs.overrun || errs.parity || errs.framing || errs.gotBreak {
@@ -1008,7 +1016,7 @@ public final class KeyspanUSBController: @unchecked Sendable {
                         }
                     } else if status != kIOReturnSuccess {
                         self.log("Port \(port.index + 1) RX[\(bufferIndex)] status=0x\(String(format: "%x", status))")
-                        try? pipe.clearStall()
+                        try? port.inPipes[bufferIndex]?.clearStall()
                     }
                     self.submitPortRxRead(port, bufferIndex: bufferIndex)
                 }
@@ -1025,7 +1033,7 @@ public final class KeyspanUSBController: @unchecked Sendable {
             guard let self, let port else { return }
             self.queue.async {
                 guard port.active, status != kIOReturnAborted else { return }
-                if status != kIOReturnSuccess { try? pipe.clearStall() }
+                if status != kIOReturnSuccess { try? port.inAckPipe?.clearStall() }
                 self.submitPortAckRead(port)
             }
         }

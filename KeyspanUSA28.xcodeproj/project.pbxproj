@@ -14,7 +14,7 @@
 		444F14B323AD64DE524FDCFE /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C451787FCF2D33334792D320 /* ContentView.swift */; };
 		56A51713E24BB42714F9606E /* KeyspanUSA28Controller.iig in Sources */ = {isa = PBXBuildFile; fileRef = 9BAA647F5B3F9B29AC15A749 /* KeyspanUSA28Controller.iig */; };
 		5E14600F0813FA95A2CB2E65 /* KeyspanViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 005E6AEAE4C0237CD8E452D9 /* KeyspanViewModel.swift */; };
-		5FDC0A1FF565CF296E118FEA /* KeyspanUSA28Driver.dext in Embed System Extensions */ = {isa = PBXBuildFile; fileRef = 5FD61F1B3863E2512FB28F04 /* KeyspanUSA28Driver.dext */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		5FDC0A1FF565CF296E118FEA /* com.triangulum-research.KeyspanUSA28.Driver.dext in Embed System Extensions */ = {isa = PBXBuildFile; fileRef = 5FD61F1B3863E2512FB28F04 /* com.triangulum-research.KeyspanUSA28.Driver.dext */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		61D27CDFADBE136198D2CCEC /* KeyspanUSA28FirmwareLoader.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A953054B6DF017BB0BB13A3B /* KeyspanUSA28FirmwareLoader.cpp */; };
 		6341800F094B5AFAFB039A32 /* KeyspanUSA28SerialPort.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 8CF58849B22DC0874C2B1DB1 /* KeyspanUSA28SerialPort.cpp */; };
 		6877C08FD885D717B791397D /* DriverStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E6C370F9C9C11EA042A94FC /* DriverStatusView.swift */; };
@@ -61,7 +61,7 @@
 			dstPath = "$(SYSTEM_EXTENSIONS_FOLDER_PATH)";
 			dstSubfolderSpec = 16;
 			files = (
-				5FDC0A1FF565CF296E118FEA /* KeyspanUSA28Driver.dext in Embed System Extensions */,
+				5FDC0A1FF565CF296E118FEA /* com.triangulum-research.KeyspanUSA28.Driver.dext in Embed System Extensions */,
 			);
 			name = "Embed System Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -84,7 +84,7 @@
 		4F7B9101ED29ADB49278CBB0 /* KeyspanProtocolTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KeyspanProtocolTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5A6155309942B31C32FDB7CD /* KeyspanProtocol.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = KeyspanProtocol.c; sourceTree = "<group>"; };
 		5C678C3F7A581E8E0D24E3FD /* KeyspanUSA28Controller.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = KeyspanUSA28Controller.cpp; sourceTree = "<group>"; };
-		5FD61F1B3863E2512FB28F04 /* KeyspanUSA28Driver.dext */ = {isa = PBXFileReference; explicitFileType = "wrapper.driver-extension"; includeInIndex = 0; path = KeyspanUSA28Driver.dext; sourceTree = BUILT_PRODUCTS_DIR; };
+		5FD61F1B3863E2512FB28F04 /* com.triangulum-research.KeyspanUSA28.Driver.dext */ = {isa = PBXFileReference; explicitFileType = "wrapper.driver-extension"; includeInIndex = 0; path = "com.triangulum-research.KeyspanUSA28.Driver.dext"; sourceTree = BUILT_PRODUCTS_DIR; };
 		633EFE5154C68B43E74846AC /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 		6C93A7376B0FD6690CBCD589 /* KeyspanUSA28Driver.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = KeyspanUSA28Driver.entitlements; sourceTree = "<group>"; };
 		7E46376477A6D4BFD668EBE8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -94,7 +94,7 @@
 		8CF58849B22DC0874C2B1DB1 /* KeyspanUSA28SerialPort.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = KeyspanUSA28SerialPort.cpp; sourceTree = "<group>"; };
 		9BAA647F5B3F9B29AC15A749 /* KeyspanUSA28Controller.iig */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.iig; path = KeyspanUSA28Controller.iig; sourceTree = "<group>"; };
 		9D60CAF22A63FE40CC230C5E /* KeyspanFirmware.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = KeyspanFirmware.c; sourceTree = "<group>"; };
-		A59D7E424E1E54CECBF38D5A /* keyspan-usa28-bridge */ = {isa = PBXFileReference; includeInIndex = 0; path = "keyspan-usa28-bridge"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A59D7E424E1E54CECBF38D5A /* keyspan-usa28-bridge */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "keyspan-usa28-bridge"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A953054B6DF017BB0BB13A3B /* KeyspanUSA28FirmwareLoader.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = KeyspanUSA28FirmwareLoader.cpp; sourceTree = "<group>"; };
 		AE13892CFF3E80756A26C055 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		BCAFE66DA735C78AEA619229 /* KeyspanProtocolXCTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyspanProtocolXCTests.swift; sourceTree = "<group>"; };
@@ -173,7 +173,7 @@
 				A59D7E424E1E54CECBF38D5A /* keyspan-usa28-bridge */,
 				4F7B9101ED29ADB49278CBB0 /* KeyspanProtocolTests.xctest */,
 				892D9A9B83B2AD48CFD7BD0A /* KeyspanUSA28.app */,
-				5FD61F1B3863E2512FB28F04 /* KeyspanUSA28Driver.dext */,
+				5FD61F1B3863E2512FB28F04 /* com.triangulum-research.KeyspanUSA28.Driver.dext */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -317,7 +317,7 @@
 			packageProductDependencies = (
 			);
 			productName = KeyspanUSA28Driver;
-			productReference = 5FD61F1B3863E2512FB28F04 /* KeyspanUSA28Driver.dext */;
+			productReference = 5FD61F1B3863E2512FB28F04 /* com.triangulum-research.KeyspanUSA28.Driver.dext */;
 			productType = "com.apple.product-type.driver-extension";
 		};
 		B5853BCD6CECEB544A7B30E8 /* keyspan-usa28-bridge */ = {
@@ -347,16 +347,7 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 2720;
 				TargetAttributes = {
-					41232CFE2BF9592A59ED594A = {
-						DevelopmentTeam = "";
-					};
 					A6074A677413CF9603A689F9 = {
-						DevelopmentTeam = "";
-					};
-					A69BC6259F76E73818E61978 = {
-						DevelopmentTeam = "";
-					};
-					B5853BCD6CECEB544A7B30E8 = {
 						DevelopmentTeam = "";
 					};
 				};
@@ -452,7 +443,10 @@
 		2DFA46439BE6AC9D09F9A918 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 6NRR3482LS;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -460,6 +454,7 @@
 				MACOSX_DEPLOYMENT_TARGET = 27.2;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.triangulum-research.KeyspanUSA28.CLI";
 				PRODUCT_NAME = "keyspan-usa28-bridge";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = macosx;
 				SWIFT_OBJC_BRIDGING_HEADER = Sources/Shared/KeyspanBridgingHeader.h;
 				SWIFT_VERSION = 6.0;
@@ -501,7 +496,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_IDENTITY = "-";
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = NO;
@@ -555,8 +550,10 @@
 				CODE_SIGNING_ALLOWED = NO;
 				CODE_SIGNING_REQUIRED = NO;
 				CODE_SIGN_ENTITLEMENTS = "";
-				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 6NRR3482LS;
 				DRIVERKIT_DEPLOYMENT_TARGET = 27.2;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Sources/Driver/Info.plist;
@@ -566,6 +563,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.triangulum-research.KeyspanUSA28.Driver";
 				PRODUCT_NAME = "com.triangulum-research.KeyspanUSA28.Driver";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = driverkit;
 				SKIP_INSTALL = YES;
 			};
@@ -580,6 +578,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 6NRR3482LS;
 				DRIVERKIT_DEPLOYMENT_TARGET = 27.2;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Sources/Driver/Info.plist;
@@ -641,7 +640,10 @@
 		AAFAE109F6B1AD0FEBD5D59F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 6NRR3482LS;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -649,6 +651,7 @@
 				MACOSX_DEPLOYMENT_TARGET = 27.2;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.triangulum-research.KeyspanUSA28.CLI";
 				PRODUCT_NAME = "keyspan-usa28-bridge";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = macosx;
 				SWIFT_OBJC_BRIDGING_HEADER = Sources/Shared/KeyspanBridgingHeader.h;
 				SWIFT_VERSION = 6.0;
@@ -690,7 +693,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_IDENTITY = "-";
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = NO;
@@ -731,6 +734,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 6NRR3482LS;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Sources/App/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
