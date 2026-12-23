@@ -20,3 +20,6 @@ build/
 *.sit
 *.hqx
 *.sit.hqx
+
+# Generated firmware blobs (fetched from linux-firmware at build time)
+Sources/Shared/KeyspanFirmware.c
