@@ -22,19 +22,24 @@ Open `KeyspanUSA28.xcodeproj` directly in Xcode and use the shared schemes:
 - **`keyspan-usa28-bridge`**: CLI bridge tool (`--probe`, `--loopback-test`, `--bridge`).
 - **`KeyspanUSA28Driver`**: Native DriverKit `.dext` target.
 
-`Debug` builds use ad-hoc signing (`-`) with DriverKit entitlements disabled so local Xcode runs work out of the box with SIP enabled. `Release` builds enable `Automatic` signing and the `.entitlements` files for signed DriverKit distribution.
+`Debug` builds use ad-hoc signing (`-`) with DriverKit entitlements disabled so local Xcode runs work out of the box with SIP enabled. `Release` builds enable `Automatic` signing and the `.entitlements` files for signed DriverKit distribution—set your own `DEVELOPMENT_TEAM` (and update the `com.triangulum-research.*` bundle ID prefix if distributing).
 
-From the command line:
+From the command line (no `xcodegen` needed unless you edit `project.yml`; install it with `brew install xcodegen`):
 
 ```bash
-python3 Scripts/generate_firmware_headers.py --fetch
-xcodegen generate
 xcodebuild -project KeyspanUSA28.xcodeproj -scheme KeyspanUSA28 -configuration Debug build
 xcodebuild -project KeyspanUSA28.xcodeproj -scheme KeyspanUSA28 -configuration Debug test
 xcodebuild -project KeyspanUSA28.xcodeproj -scheme keyspan-usa28-bridge -configuration Debug build
 ```
 
-Firmware binaries are **not** stored in this repository. On first build, a pre-build script runs `Scripts/generate_firmware_headers.py --fetch` to download `usa28.fw` and `usa28x.fw` from a pinned commit of the `linux-firmware` repository, verifies their SHA-256 checksums, caches them under `build/firmware/`, and generates the gitignored `Sources/Shared/KeyspanFirmware.c`. For offline builds, place the firmware files in a directory and run `python3 Scripts/generate_firmware_headers.py /path/to/firmware`.
+If you modify `project.yml`, regenerate the Xcode project after fetching the firmware:
+
+```bash
+python3 Scripts/generate_firmware_headers.py --fetch
+xcodegen generate
+```
+
+Firmware binaries are **not** stored in this repository. The first build requires internet access (and `python3`, included with Xcode Command Line Tools): the `FetchKeyspanFirmware` aggregate target runs `Scripts/generate_firmware_headers.py --fetch` to download `usa28.fw` and `usa28x.fw` from a pinned commit of the `linux-firmware` repository, verifies their SHA-256 checksums, caches them under `build/firmware/`, and generates the gitignored `Sources/Shared/KeyspanFirmware.c`. For offline builds, place the firmware files in a directory and run `python3 Scripts/generate_firmware_headers.py /path/to/firmware`.
 
 ## Usage
 
